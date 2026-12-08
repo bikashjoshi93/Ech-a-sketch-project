@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.controls {
+    display: flex;
+    gap: 40px;
+}
+
+.sketchpad {
+    display: flex;
+    flex-wrap: wrap;
+    width: 500px;
+    height: 600px;
+    border: 5px solid black;
+}
+
+.sketch-grid {
+    flex: 1 1 auto;
+}
+
